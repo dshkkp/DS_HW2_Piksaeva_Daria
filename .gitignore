@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+kaggle.json
+.DS_Store
+runs/
+data/EuroSAT_RGB/
